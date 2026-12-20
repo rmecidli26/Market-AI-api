@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.turbo/
+*.tsbuildinfo
+
+# people who may sign in (personal emails, keep out of git)
+access-emails.txt
+
+.next-demo/
+
+.next-demo-*/
+.next-dev-*/

@@ -1,0 +1,31 @@
+{
+  "name": "market-ai",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "pnpm -r run build",
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm -r run test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:migrate": "pnpm --filter @market-ai/api run db:migrate",
+    "db:seed:demo": "pnpm --filter @market-ai/api run db:seed:demo",
+    "db:scenario:transfer": "pnpm --filter @market-ai/api run db:scenario:transfer",
+    "db:demo:topup": "pnpm --filter @market-ai/api run db:demo:topup",
+    "db:clear": "pnpm --filter @market-ai/api run db:clear",
+    "db:photos": "pnpm --filter @market-ai/api run db:photos",
+    "dev": "node scripts/start.mjs demo",
+    "build:api": "pnpm --filter @market-ai/schemas run build && pnpm --filter @market-ai/api run build",
+    "start:api": "pnpm --filter @market-ai/api run start:prod",
+    "demo": "node scripts/start.mjs demo",
+    "db:setup-admins": "pnpm --filter @market-ai/api run db:setup-admins",
+    "dev:db": "node scripts/start.mjs db"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2"
+  }
+}
